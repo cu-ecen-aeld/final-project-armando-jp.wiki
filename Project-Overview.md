@@ -18,7 +18,7 @@ TBD: Mention the number and type of boards you would like to borrow from the dep
 N/A
 
 # Previously Discussed Content
-This project will build upon **Linux socket programming**.
+This project will build upon **Linux socket programming**, **Building an image with Yocto**, 
 
 # New Content
 This project will explore utilizing SPI/I2C in an embedded Linux as an interface to different environmental sensors.
@@ -27,13 +27,9 @@ This project will explore utilizing SPI/I2C in an embedded Linux as an interface
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
-TBD: Modify the content below:
+Yocto Repository will be hosted at (this repo)[https://github.com/cu-ecen-5013/final-project-armando-jp].
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Server Application code will be hosted in a repository at [this link](https://github.com/armando-jp/aesd-final-project-server).
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
