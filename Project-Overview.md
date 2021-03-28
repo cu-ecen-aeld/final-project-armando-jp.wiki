@@ -1,9 +1,6 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
-
+The goal of this project is to create a Linux distribution which implements server application that can report the current ambient light levels (in LUX) back to clients for the Beaglebone Black hardware.
 
 # Target Build System
 Yocto
