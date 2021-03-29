@@ -1,6 +1,7 @@
 # Overview
-Include at least one block diagram showing all hardware components and interactions.
-The goal of this project is to create a Linux distribution which implements server application that can report the current ambient light levels (in LUX) back to clients for the Beaglebone Black hardware.
+![block diagram](docs/block_diagram.jpg)
+
+The goal of this project is to create a Linux distribution which implements server application that can enqueue a sequence of LED states (ON/OFF) and output them in 1s intervals. 
 
 # Target Build System
 Yocto
@@ -9,24 +10,33 @@ Yocto
 BeagleBone Black Rev. C
 Supported by the [Yocto Documentation](https://docs.yoctoproject.org/singleindex.html) and the [AESD Supported Hardware Wiki](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
-
+Hardware will be provided by self.
 # Open Source Projects Used
-N/A
+No open source projects will be utilized for this project.
 
 # Previously Discussed Content
-This project will build upon **Linux socket programming**, **Building an image with Yocto**, 
+This project will build upon 
+* Linux socket programming
+* Building a custom Linux image with Yocto
+* Startup scripts
+* Rootfs overlays
+* Daemons
+* Reading/writing files 
+* Timers 
+* Interrupts
 
 # New Content
-This project will explore utilizing SPI/I2C in an embedded Linux as an interface to different environmental sensors.
+This project will explore utilizing of 
+* GPIO in an embedded Linux environment
+* LAN configuration in a Linux environment
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+No content from previous semesters will be utilized in this project.
 
 # Source Code Organization
-Yocto Repository will be hosted at (this repo)[https://github.com/cu-ecen-5013/final-project-armando-jp].
+Yocto Repository will be hosted at [this repo](https://github.com/cu-ecen-5013/final-project-armando-jp).
 
 Server Application code will be hosted in a repository at [this link](https://github.com/armando-jp/aesd-final-project-server).
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule](https://github.com/cu-ecen-5013/final-project-armando-jp/wiki/Project-Schedule)
