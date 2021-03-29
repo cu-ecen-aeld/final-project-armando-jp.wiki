@@ -1,7 +1,7 @@
 # Overview
 ![block diagram](https://github.com/cu-ecen-5013/final-project-armando-jp/blob/master/docs/block_diagram.jpg)
 
-The goal of this project is to create a Linux distribution which implements server application that can enqueue a sequence of LED states (ON/OFF) and output them in 1s intervals. 
+The goal of this project is to create a Linux distribution using Yocto which implements a server application that can enqueue a sequence of LED states (ON/OFF) and output them in 1s intervals. 
 
 # Target Build System
 Yocto
@@ -27,6 +27,7 @@ This project will build upon
 
 # New Content
 This project will explore utilizing of 
+* Image creation for Beaglebone Black using Yocto
 * GPIO in an embedded Linux environment
 * LAN configuration in a Linux environment
 
