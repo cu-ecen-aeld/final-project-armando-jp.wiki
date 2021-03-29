@@ -1,5 +1,5 @@
 # Overview
-![block diagram](docs/block_diagram.jpg)
+![block diagram](/docs/block_diagram.jpg)
 
 The goal of this project is to create a Linux distribution which implements server application that can enqueue a sequence of LED states (ON/OFF) and output them in 1s intervals. 
 
