@@ -1,5 +1,5 @@
 # Overview
-![block diagram](https://github.com/cu-ecen-5013/final-project-armando-jp/blob/master/docs/block_diagram.jpg)
+![block diagram](https://github.com/cu-ecen-5013/final-project-armando-jp/blob/master/docs/block_diagram.png)
 
 The goal of this project is to create a Linux distribution using Yocto which implements a server application that can enqueue a sequence of LED states (ON/OFF) and output them in 1s intervals. 
 
