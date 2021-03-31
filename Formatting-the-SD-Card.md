@@ -45,4 +45,4 @@ bs=1M `
     * Flow control: none
 4. Once the BBB is instantiated, the following screen should be seen
 
-![boot-screen](https://github.com/cu-ecen-5013/final-project-armando-jp/blob/master/docs/serial-boot-screen.PNG)
+![boot-screen](https://github.com/cu-ecen-5013/final-project-armando-jp/blob/master/docs/serial-boot-screen.png)
