@@ -32,7 +32,17 @@ This page walks you through setting up and flashing the Yocto image onto the SD 
 bs=1M `
 
 # Validating SD Card with BBB
-1. Connect a serial to USB converter between the host PC and the J1 header on the BBB.
-![BBB_J1_Header](/docs/BBB_J1_Header.PNG)
-1. Insert SD card into BBB (P10)
-2. 
+1. Connect a serial to USB converter between the host PC and the J1 header on the BBB
+
+![BBB_J1_Header](https://github.com/cu-ecen-5013/final-project-armando-jp/blob/master/docs/BBB_J1_Header.PNG)
+
+2. Insert SD card into BBB (P10)
+3. Open a terminal emulator using the following specs
+    * Speed: 115200 baud
+    * Data: 8 bit
+    * Parity: none
+    * Stop bits: 1 bit
+    * Flow control: none
+4. Once the BBB is instantiated, the following screen should be seen
+
+![boot-screen](https://github.com/cu-ecen-5013/final-project-armando-jp/blob/master/docs/serial-boot-screen.PNG)
