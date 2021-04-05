@@ -28,8 +28,7 @@ This page walks you through setting up and flashing the Yocto image onto the SD 
 
 # Flashing the image to the SD Card
 1. Change the working directory to `poky/build-bbb/tmp/deploy/images`
-2. To flash the image type `sudo dd if=core-image-minimal-dev-beaglebone-yocto.wic of=/dev/sdb bs=4096 status=progress
-bs=1M `
+2. To flash the image type `sudo dd if=core-image-minimal-dev-beaglebone-yocto.wic of=/dev/sdb status=progress bs=1M `
 
 # Validating SD Card with BBB
 1. Connect a serial to USB converter between the host PC and the J1 header on the BBB
