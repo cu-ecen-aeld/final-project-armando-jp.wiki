@@ -22,7 +22,7 @@ This page walks you through setting up and flashing the Yocto image onto the SD 
     4. Press **enter** to accept the default first sector
     5. Press **enter** to accept the default last sector
     6. Type **w** to write the new partition information to the SD card
-    7. Type `unmount /dev/sdv1` (replacing x with the drive letter)
+    7. Type `umount /dev/sdx1` (replacing x with the drive letter)
 3. Create the FAT filesystem
     1. Type `mkfs.vfat -F 32 /dev/sdx1` (replacing x with your SD card drive letter)
 
