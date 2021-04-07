@@ -12,7 +12,7 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1 | :heavy_plus_sign:   | Armando | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/1) |
+| Sprint 1 | :heavy_check_mark:  | Armando | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/1) |
 | Sprint 1 | :heavy_plus_sign:   | Armando | [GPIO init startup script](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/2) |
 | Sprint 1 | :heavy_check_mark:  | Armando | [Server connect to clients](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/3) |
 | Sprint 1 | :heavy_plus_sign:   | Armando | [Static IP address on BBB](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/4) |
