@@ -27,7 +27,7 @@ This page walks you through setting up and flashing the Yocto image onto the SD 
     1. Type `mkfs.vfat -F 32 /dev/sdx1` (replacing x with your SD card drive letter)
 
 # Flashing the image to the SD Card
-1. Change the working directory to `poky/build-bbb/tmp/deploy/images`
+1. Change the working directory to `poky/build-bbb/tmp/deploy/images/beaglebone-yocto`
 2. To flash the image type `sudo dd if=core-image-minimal-dev-beaglebone-yocto.wic of=/dev/sdb status=progress bs=1M `
 
 # Validating SD Card with BBB
