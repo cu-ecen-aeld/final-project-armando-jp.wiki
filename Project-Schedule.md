@@ -13,9 +13,9 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1 | :heavy_check_mark:  | Armando | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/1) |
-| Sprint 1 | :heavy_plus_sign:   | Armando | [GPIO init startup script](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/2) |
+| Sprint 1 | :heavy_check_mark:   | Armando | [GPIO init startup script](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/2) |
 | Sprint 1 | :heavy_check_mark:  | Armando | [Server connect to clients](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/3) |
-| Sprint 1 | :heavy_plus_sign:   | Armando | [Static IP address on BBB](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/4) |
+| Sprint 1 | :heavy_check_mark:   | Armando | [Static IP address on BBB](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/4) |
 | Sprint 2 | :heavy_check_mark:  | Armando | [Implement server cmd buffering](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/5) |
 | Sprint 2 | :heavy_plus_sign:   | Armando | [Implement Server in Daemon Mode](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/6) |
 | Sprint 2 | :heavy_plus_sign:       | Armando | [Implement init scripts for server](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/7) |
