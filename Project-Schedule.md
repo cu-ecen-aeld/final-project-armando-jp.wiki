@@ -20,6 +20,6 @@ Please use these status icons for the status column:
 | Sprint 2 | :heavy_check_mark:   | Armando | [Implement Server in Daemon Mode](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/6) |
 | Sprint 2 | :heavy_check_mark:  | Armando | [Implement init scripts for server](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/7) |
 | Sprint 2 | :heavy_check_mark:       | Armando | [Implement server GPIO control](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/8) |
-| Sprint 3 | :heavy_plus_sign:       | Armando | [Implement timing features](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/9) |
+| Sprint 3 | :heavy_check_mark:       | Armando | [Implement timing features](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/9) |
 | Sprint 3 | :heavy_check_mark:       | Armando | [Implement start/stop cmds](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/10) |
-| Sprint 3 | :heavy_plus_sign:       | Armando | [Implement GPIO output speed control](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/11) |
+| Sprint 3 | :heavy_check_mark:       | Armando | [Implement GPIO output speed control](https://github.com/cu-ecen-5013/final-project-armando-jp/issues/11) |
