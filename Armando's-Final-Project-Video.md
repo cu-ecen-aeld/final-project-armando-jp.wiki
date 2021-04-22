@@ -1,24 +1,29 @@
 # Overview
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provide's an overview of Armando's contribution to the AESD Final Project LAN Lights
 
 # Video Outline
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Downloading Project Source
+* Building Project Using Scrip
+* Setting up and flashing uSD card with Linux Image
+* Setting up Beaglebone Black, LED, Ethernet, uSD card, and Power
+* Building client application
+* Demonstrate client connecting to server on Beaglebone Black
+* Demonstrate sending LED state commands and starting/stopping light pattern, changing light pattern speed.
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+* Configuring recipes in Yocto.
+* Reading the Yocto documentation. 
+* Understanding how rootfs overlays work in Yocto
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
-
+* Reading the Yocto documentation.
+* Learning to read through forums and mailing lists for solutions.
+* Basic LAN networking concepts between devices.
+* Utilizing GPIO device drivers on Beaglebone Black
+* Using pthreads to accomplish listening and sending tasks in parallel. 
