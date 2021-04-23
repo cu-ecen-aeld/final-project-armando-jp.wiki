@@ -13,4 +13,4 @@ Welcome to the final-project-armando-jp wiki!
 10. Insert LED cathode into position 45 of the P9 header. 
 11. Insert the anode LED into position 27 if the P9 header.
 12. Configure ethernet port on PC side if necessary. [(instructions)](https://github.com/cu-ecen-5013/final-project-armando-jp/wiki/Setting-Up-the-BBB-and-PC-Network)
-12. Run `runclient.sh`
+12. Run `runclient.sh 192.168.3.80`
