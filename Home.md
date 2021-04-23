@@ -1,7 +1,7 @@
 Welcome to the final-project-armando-jp wiki!
 
 # Running the project # 
-1. Clone [this repo](https://github.com/cu-ecen-5013/final-project-armando-j)
+1. Clone [this repo](https://github.com/cu-ecen-5013/final-project-armando-jp)
 2. `cd` into **final-project-armando-jp**
 3. Run`git submodule update --init --recursive`
 4. Run `build-bbb.sh`
