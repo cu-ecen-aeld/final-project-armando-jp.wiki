@@ -3,7 +3,7 @@
 This page provide's an overview of Armando's contribution to the AESD Final Project LAN Lights
 
 # Video Outline
-See <TODO: insert link to video>
+[![AESD Final Project Video](https://img.youtube.com/vi/0bD6wCi9O5U/0.jpg)](https://www.youtube.com/watch?v=0bD6wCi9O5U "AESD Final Project Video")
 
 The video demonstrates:
 * Downloading Project Source
