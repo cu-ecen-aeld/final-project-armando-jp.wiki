@@ -7,11 +7,10 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 * Downloading Project Source
-* Building Project Using Scrip
-* Setting up and flashing uSD card with Linux Image
+* Building Project Using **build-bbb.sh**
+* Setting up and flashing uSD card with Linux Image using **flashsd.sh**
 * Setting up Beaglebone Black, LED, Ethernet, uSD card, and Power
-* Building client application
-* Demonstrate client connecting to server on Beaglebone Black
+* Demonstrate client connecting to server on Beaglebone Black (**runclient.sh**)
 * Demonstrate sending LED state commands and starting/stopping light pattern, changing light pattern speed.
 
 ## Challenges
